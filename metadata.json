@@ -1,0 +1,6 @@
+{
+  "name": "Cap Cat Premium",
+  "description": "Free professional multi-track video editor with real-time effects, filters, keyframes, multilingual captions, audio mixing, watermark-free export, and server-side AI tools.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
